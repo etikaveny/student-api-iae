@@ -56,7 +56,7 @@ class StudentController extends Controller
         if (!$student) {
 
             return response()->json([
-                'status' => 'failed',
+                'status' => 'Not Found',
                 'message' => 'Data mahasiswa tidak ditemukan'
             ], 404);    } 
              return response()->json([
@@ -75,7 +75,7 @@ class StudentController extends Controller
         if (!$student) {
 
             return response()->json([
-                'status' => 'failed',
+                'status' => 'Not Found',
                 'message' => 'Data mahasiswa tidak ditemukan'
             ], 404);
     }
@@ -97,7 +97,7 @@ class StudentController extends Controller
         if (!$student) {
 
             return response()->json([
-                'status' => 'failed',
+                'status' => 'Not Found',
                 'message' => 'Data mahasiswa tidak ditemukan'
             ], 404);
 
